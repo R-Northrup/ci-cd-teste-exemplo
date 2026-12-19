@@ -22,6 +22,7 @@
   },
   "homepage": "https://github.com/EBAC-QE/ci-cd-teste-exemplo#readme",
   "dependencies": {
+    "allure-commandline": "^2.46.2",
     "cypress": "^14.5.4"
   },
   "devDependencies": {
