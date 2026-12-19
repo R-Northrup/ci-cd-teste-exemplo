@@ -6,7 +6,7 @@
   "scripts": {
     "test": "npx cypress run",
     "testChrome": "npx cypress run --browser chrome",
-    "report": "npx allure generate --clean allure-results -output allure-report",
+    "report": "npx allure generate --clean allure-results --output allure-report",
     "allure": "npm run test && npm run report && npx allure open allure-report"
   },
   "repository": {
